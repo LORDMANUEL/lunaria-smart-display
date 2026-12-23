@@ -1,0 +1,88 @@
+/* Kawaii and celestial theme palettes */
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade]):not(.night){color-scheme:light;--text:#24344b;--muted:#52677f;--gold:#725f9c;--teal:#4f7293;--line:#9caec77a;--panel:#f7f5fd;--panel2:#f0edff;--tile-bg:#ffffff8c}
+body[data-skin=cafe]:not(.night){--text:#173d47;--gold:#387a87;--teal:#2d7f74;--panel:#edf9fa;--panel2:#e2f1f1;--muted:#4d737a}
+body[data-skin=jade]:not(.night){--text:#2d4841;--gold:#97713d;--teal:#4b7a67;--panel:#f9f8e8;--panel2:#e6efe0;--muted:#446c59;--line:#a3b8a68c}
+body[data-skin=goddess]:not(.night){--text:#e9e9ff;--gold:#f2d6aa;--teal:#b3d5e8;--line:#b8b6ef52;--panel:#15213b;--panel2:#273459;--tile-bg:#5b68ac24}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade]):not(.night) .bgShade{background:linear-gradient(90deg,#fffaf2a6,transparent 70%)}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade]):not(.night) .widgetDeck .page{background:#fffdf3dc;box-shadow:0 12px 35px #374c6226}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade]):not(.night) .widgetDeck .clockCard{background:transparent;box-shadow:none;border:0}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade]):not(.night) :is(.clockFoot,.clockMode,.headRight button,.presetList button,.playerBar button,.settingGroup,.field input,.field select){background:#fffdf6b8;color:var(--text);border-color:var(--line)}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade]):not(.night) :is(.brand small,.date,.label,.clockFoot small,.clockMode,#radioState){color:var(--muted)}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade]):not(.night) .station{background:linear-gradient(145deg,#ffffffd9,var(--panel2));border-color:var(--line);box-shadow:0 5px 12px #555b5420}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade]):not(.night) .presetList button.selected{background:var(--panel2);border-color:var(--teal);color:var(--teal)}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade]):not(.night) .clock{text-shadow:0 2px 8px #fff8}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .widgetDeck .clockCard{align-items:flex-start;text-align:left;padding-left:7%}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .clockTop{left:7%;justify-content:flex-start}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .clockFoot{left:7%;transform:none}
+body[data-skin=goddess] .bgShade{background:linear-gradient(90deg,#080e2878,#080e2811)}
+body[data-skin=goddess] .clock{font-family:Georgia,serif;font-weight:500;color:#f8ebd4;text-shadow:0 0 22px #b3b0ff88}
+.kawaiiSwatch{background-image:url(kawaii.webp)}.cafeSwatch{background-image:url(anime-cafe.webp)}.jadeSwatch{background-image:url(jade-goddess.webp)}.goddessSwatch{background-image:url(moon-goddess.webp)}
+#config .themePicker{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-height:600px){#config .themePicker{gap:5px}#config .themePicker button{min-height:49px}#config .swatch{height:28px}#config .themePicker small{font-size:11px}}
+/* Distinct animations for each new theme. Original, lightweight scenes. */
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]):not(.night) .ambientFX{display:block}
+body[data-skin=kawaii] .ambientFX i{top:22%;width:14px;height:14px;background:linear-gradient(135deg,#e7d7ff,#91dbff);clip-path:polygon(50% 0,60% 38%,100% 50%,60% 62%,50% 100%,38% 62%,0 50%,38% 38%);box-shadow:none;border-radius:0;animation:star-dance 6s ease-in-out infinite}
+body[data-skin=kawaii] .ambientFX i:nth-child(even){top:63%;animation-delay:-2s;width:10px;height:10px}
+body[data-skin=kawaii] .ambientFX i:nth-child(3n){top:42%;animation-delay:-4s}
+@keyframes star-dance{0%,100%{opacity:0;transform:translateY(18px) scale(.4) rotate(0)}45%{opacity:.95;transform:translateY(-12px) scale(1.15) rotate(60deg)}70%{opacity:.35;transform:translateY(-24px) scale(.8) rotate(95deg)}}
+body[data-skin=cafe] .ambientFX i{top:auto;bottom:-12%;width:9px;height:9px;border-radius:50%;background:#c7f2fa;box-shadow:0 0 10px #80d6e3;animation:float-bubble 11s linear infinite}
+body[data-skin=cafe] .ambientFX i:nth-child(3n){width:12px;height:12px;background:#f3b7cd;clip-path:polygon(50% 91%,0 45%,0 23%,15% 6%,34% 6%,50% 25%,66% 6%,85% 6%,100% 23%,100% 45%);border-radius:0}
+@keyframes float-bubble{0%{opacity:0;transform:translate3d(0,0,0) scale(.55)}15%{opacity:.7}70%{opacity:.55}100%{opacity:0;transform:translate3d(43px,-125vh,0) scale(1.3)}}
+body[data-skin=jade] .ambientFX i{top:-10%;height:13px;width:8px;background:linear-gradient(150deg,#fff7a5,#e0b94c);box-shadow:0 0 7px #efd89566;border-radius:70% 30% 70% 30%;animation:jade-petals 15s linear infinite}
+body[data-skin=jade] .ambientFX i:nth-child(3n){background:#fffdf3;width:12px;height:12px;clip-path:polygon(50% 0,61% 36%,100% 50%,61% 64%,50% 100%,39% 64%,0 50%,39% 36%)}
+@keyframes jade-petals{0%{opacity:0;transform:translate3d(0,0,0) rotate(0)}14%{opacity:.78}70%{opacity:.55}100%{opacity:0;transform:translate3d(-80px,125vh,0) rotate(310deg)}}
+body[data-skin=goddess] .ambientFX i{top:auto;bottom:-12%;height:18px;width:12px;background:radial-gradient(circle,#ffedb1,#e3a268 65%,#8c4e38);border-radius:3px;box-shadow:0 0 13px #f8b564b0;animation:lantern-up 19s linear infinite}
+body[data-skin=goddess] .ambientFX i:nth-child(2n){height:9px;width:9px;background:#fff0d0;clip-path:polygon(50% 0,60% 38%,100% 50%,60% 62%,50% 100%,40% 62%,0 50%,40% 38%);animation-duration:15s}
+@keyframes lantern-up{0%{opacity:0;transform:translate3d(0,0,0) scale(.85)}15%{opacity:.85}75%{opacity:.65}100%{opacity:0;transform:translate3d(55px,-130vh,0) scale(.5)}}
+/* Theme-specific environmental motifs, aligned to the original background. */
+.themeMotion{position:absolute;inset:0;pointer-events:none;display:none}
+body:is([data-skin=car],[data-skin=moon],[data-skin=space],[data-skin=sunrise],[data-skin=ink],[data-skin=jade],[data-skin=goddess],[data-skin=kawaii],[data-skin=cafe]):not(.night) .sceneFX{display:block}
+body:not([data-skin=hello]) :is(.animeExpression,.teaSteam){display:none}
+body:is([data-skin=car],[data-skin=moon],[data-skin=space],[data-skin=sunrise],[data-skin=ink],[data-skin=jade],[data-skin=goddess],[data-skin=kawaii],[data-skin=cafe]) .themeMotion{display:block}
+.themeMotion i{position:absolute;display:block;opacity:0;pointer-events:none}
+body[data-skin=car] .themeMotion i{border-radius:50%;background:radial-gradient(circle,#fff6cc8c,#ffc77740 35%,transparent 75%);animation:headlight-breathe 3s ease-in-out infinite alternate;width:9%;height:18%;left:48%;top:55%}
+body[data-skin=car] .themeMotion i:nth-child(2){left:66%;top:55%}
+body[data-skin=car] .themeMotion i:nth-child(3){left:46%;top:80%;height:10%;width:15%;background:radial-gradient(ellipse,#ffda9955,transparent 70%)}
+body[data-skin=car] .themeMotion i:nth-child(4){left:65%;top:82%;height:10%;width:15%;background:radial-gradient(ellipse,#ffda9955,transparent 70%)}
+@keyframes headlight-breathe{from{opacity:.3;transform:scale(.82)}to{opacity:.85;transform:scale(1.1)}}
+body[data-skin=moon] .themeMotion i{left:64%;top:79%;height:13%;width:25%;border:1px solid #a4d4ff70;border-radius:50%;animation:lake-wave 7s ease-out infinite}
+body[data-skin=moon] .themeMotion i:nth-child(2){animation-delay:-1.75s}body[data-skin=moon] .themeMotion i:nth-child(3){animation-delay:-3.5s}body[data-skin=moon] .themeMotion i:nth-child(4){animation-delay:-5.25s}
+@keyframes lake-wave{from{opacity:.65;transform:scale(.15)}to{opacity:0;transform:scale(1.6)}}
+body[data-skin=space] .themeMotion i{width:9%;height:1px;background:linear-gradient(90deg,transparent,#e5eeff);left:18%;top:20%;animation:meteor 10s linear infinite}
+body[data-skin=space] .themeMotion i:nth-child(2){left:35%;top:5%;animation-delay:-5s}body[data-skin=space] .themeMotion i:nth-child(3){left:8%;top:27%;animation-delay:-7.5s}body[data-skin=space] .themeMotion i:nth-child(4){left:65%;top:14%;animation-delay:-3s}
+@keyframes meteor{0%,70%{opacity:0;transform:translate3d(0,0,0) rotate(30deg)}73%{opacity:1}84%,100%{opacity:0;transform:translate3d(180px,120px,0) rotate(30deg)}}
+body[data-skin=sunrise] .themeMotion i{width:30%;height:55%;left:46%;top:20%;background:radial-gradient(ellipse,#ffe8a238,transparent 70%);animation:light-ray 9s ease-in-out infinite alternate}
+body[data-skin=jade] .themeMotion i{width:25%;height:43%;left:41%;top:45%;background:radial-gradient(ellipse,#f7efba55,transparent 70%);animation:light-ray 6s ease-in-out infinite alternate}
+body[data-skin=goddess] .themeMotion i{width:30%;height:55%;left:37%;top:12%;background:radial-gradient(ellipse,#cae1ff44,transparent 70%);animation:light-ray 8s ease-in-out infinite alternate}
+body[data-skin=kawaii] .themeMotion i{width:26%;height:45%;left:59%;top:14%;background:radial-gradient(ellipse,#ffefc625,transparent 70%);animation:light-ray 6s ease-in-out infinite alternate}
+body[data-skin=cafe] .themeMotion i{width:25%;height:39%;left:40%;top:52%;background:radial-gradient(ellipse,#c9f4e855,transparent 70%);animation:light-ray 9s ease-in-out infinite alternate}
+body:is([data-skin=sunrise],[data-skin=jade],[data-skin=goddess],[data-skin=kawaii],[data-skin=cafe]) .themeMotion i:not(:first-child){display:none}
+@keyframes light-ray{from{opacity:.2;transform:scale(.9)}to{opacity:.65;transform:scale(1.12)}}
+body[data-skin=ink] .themeMotion i{left:13%;top:28%;height:9px;width:18px;border-radius:50%;background:transparent;border-top:1.7px solid #506f6a8c;transform:rotate(-12deg);animation:crane 21s linear infinite}
+body[data-skin=ink] .themeMotion i:nth-child(2){top:34%;animation-delay:-5s}body[data-skin=ink] .themeMotion i:nth-child(3){top:23%;animation-delay:-10s}
+@keyframes crane{0%{opacity:0;transform:translateX(0) rotate(-13deg)}10%{opacity:.7}90%{opacity:.4}100%{opacity:0;transform:translateX(53vw) rotate(-13deg)}}
+.bgVideo{background:#03070d}
+/* Keep foreground controls readable and stagger every particle individually. */
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade]):not(.night) .clockFoot button{color:var(--text);border-color:var(--line);background:#fffaf2c7}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade]):not(.night) #openApps{background:var(--panel2);color:var(--text);border-color:var(--teal)}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade]):not(.night) #moreSettings{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade]):not(.night) .moon:after{background:#f7f5f4}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(2){animation-delay:-1.7s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(3){animation-delay:-4.1s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(4){animation-delay:-8.3s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(5){animation-delay:-2.8s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(6){animation-delay:-9.7s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(7){animation-delay:-5.3s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(8){animation-delay:-12.2s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(9){animation-delay:-3.9s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(10){animation-delay:-7.7s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(11){animation-delay:-13.4s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(12){animation-delay:-15.2s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(13){animation-delay:-6.8s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(14){animation-delay:-10.1s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(15){animation-delay:-17.0s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(16){animation-delay:-11.4s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(17){animation-delay:-14.2s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(18){animation-delay:-.8s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(19){animation-delay:-16.1s}
+body:is([data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess]) .ambientFX i:nth-child(20){animation-delay:-18.3s}

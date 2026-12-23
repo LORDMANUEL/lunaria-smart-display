@@ -1,0 +1,127 @@
+/* V11 — six original donghua scenes, grouped themes, refined clocks. */
+.themeCollections{display:flex;align-items:center;justify-content:center;gap:6px;margin:6px auto 8px;max-width:850px;flex-wrap:wrap}
+.themeCollections button{font-size:13px;padding:6px 12px;min-height:34px;border-radius:11px;background:var(--tile-bg,#ffffff0b);border:1px solid var(--line)}
+.themeCollections button[aria-pressed=true]{background:var(--panel2);border-color:var(--teal);color:var(--teal)}
+.winterSwatch{background-image:url(donghua-winter.webp)}.springSwatch{background-image:url(donghua-spring.webp)}.lakeSwatch{background-image:url(donghua-lake.webp)}.beachSwatch{background-image:url(donghua-beach.webp)}.autumnSwatch{background-image:url(donghua-autumn.webp)}.pilotSwatch{background-image:url(donghua-pilot.webp)}
+@media(max-height:600px){.themeCollections{gap:4px;margin:4px auto}.themeCollections button{min-height:28px;font-size:11px;padding:4px 8px}}
+body:is([data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]):not(.night){--text:#f8f9ff;--muted:#d5e1eb;--gold:#e9d6b0;--teal:#a5d9e7;--panel:#162436;--panel2:#233747;--line:#d7e4f344;--tile-bg:#ffffff10}
+body[data-skin=winter]{--gold:#d7edff;--teal:#a2d8fb;--panel:#172c47;--panel2:#233e5c}
+body[data-skin=spring]{--gold:#ffc9e0;--teal:#bde6d2;--panel:#463748;--panel2:#5c4555}
+body[data-skin=lake]{--gold:#d5fff0;--teal:#98ecd4;--panel:#143d41;--panel2:#23565a}
+body[data-skin=beach]{--gold:#ffd9a7;--teal:#abdff0;--panel:#443b40;--panel2:#564c59}
+body[data-skin=autumn]{--gold:#fbd29d;--teal:#f2dfb5;--panel:#422e29;--panel2:#5b3b31}
+body[data-skin=pilot]{--gold:#b5e7ff;--teal:#75cfff;--panel:#15243d;--panel2:#203857}
+body:is([data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]) .bgShade{background:linear-gradient(90deg,#101a3257,transparent 72%)}
+body:is([data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]) .widgetDeck .clockCard{align-items:flex-start;text-align:left;padding-left:7%;background:transparent;border:0;box-shadow:none}
+body:is([data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]) .clockTop{left:7%;justify-content:flex-start}
+body:is([data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]) .clockFoot{left:7%;transform:none}
+body:is([data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]) .date{text-shadow:0 1px 4px #000,0 0 9px #07101b}
+body:is([data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn]) .greeting{text-shadow:0 1px 4px #000,0 0 7px #0006}
+body:is([data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]) .clockFoot{background:#14233395;border:1px solid #ffffff25}
+body[data-clock-style=theme][data-skin=winter]{--clock-font:Georgia,serif;--clock-color:#fff;--clock-outline:1.1px #102d43;--clock-weight:650;--clock-shadow:0 0 23px #90dfffbb,0 3px 5px #12262d}
+body[data-clock-style=theme][data-skin=spring]{--clock-font:Georgia,serif;--clock-color:#fff8fc;--clock-outline:1px #402c3c;--clock-weight:550;--clock-shadow:0 0 18px #ffcce4c7,0 3px 5px #281b28}
+body[data-clock-style=theme][data-skin=lake]{--clock-font:Georgia,serif;--clock-color:#f3fffe;--clock-outline:1.2px #183834;--clock-weight:500;--clock-shadow:0 0 20px #a5fcdfaa,0 3px 5px #173932}
+body[data-clock-style=theme][data-skin=beach]{--clock-font:system-ui,sans-serif;--clock-color:#fff8e8;--clock-outline:1.1px #362b2a;--clock-weight:450;--clock-shadow:0 0 21px #ffd19fa6,0 3px 7px #644654}
+body[data-clock-style=theme][data-skin=autumn]{--clock-font:Georgia,serif;--clock-color:#fff3d8;--clock-outline:1.3px #492e23;--clock-weight:650;--clock-shadow:0 0 18px #ffb86b8c,0 4px 5px #4a251b}
+body[data-clock-style=theme][data-skin=pilot]{--clock-font:monospace;--clock-color:#f0fcff;--clock-outline:1.2px #071a2c;--clock-weight:700;--clock-shadow:0 0 24px #52afffdc,0 2px 6px #060c1c}
+body[data-clock-style=theme][data-skin=kawaii]{--clock-font:system-ui,sans-serif;--clock-color:#fff;--clock-outline:1.2px #423359;--clock-weight:550;--clock-shadow:0 0 21px #b4a5ff,0 3px 6px #434277}
+body[data-clock-style=theme][data-skin=cafe]{--clock-font:system-ui,sans-serif;--clock-color:#f6ffff;--clock-outline:1.2px #24434c;--clock-weight:600;--clock-shadow:0 0 18px #6fe0e7aa}
+body[data-clock-style=theme][data-skin=jade]{--clock-font:Georgia,serif;--clock-color:#fffbed;--clock-outline:1.1px #29483d;--clock-weight:550;--clock-shadow:0 0 20px #dfc77ba8}
+body[data-clock-style=theme][data-skin=goddess]{--clock-font:Georgia,serif;--clock-color:#fff4da;--clock-outline:1.2px #151e36;--clock-weight:500;--clock-shadow:0 0 25px #c4d3ff9d}
+body[data-clock-style=theme][data-skin=hello]{--clock-font:system-ui,sans-serif;--clock-color:#26334c;--clock-outline:0;--clock-weight:350;--clock-shadow:0 2px 8px #fff9}
+body[data-clock-style=theme][data-skin=moon]{--clock-font:Georgia,serif;--clock-color:#f9ead0;--clock-outline:1px #101f33;--clock-weight:500;--clock-shadow:0 0 18px #dec89776}
+body[data-clock-style=theme][data-skin=cyber]{--clock-font:monospace;--clock-color:#96f3ff;--clock-outline:1px #071727;--clock-weight:700;--clock-shadow:0 0 26px #36c9ff,0 0 5px #62d4fc}
+body[data-clock-style=theme][data-skin=ink]{--clock-font:Georgia,serif;--clock-color:#223b35;--clock-outline:0;--clock-weight:650;--clock-shadow:0 2px 9px #fff}
+body[data-clock-style=theme][data-skin=car]{--clock-font:monospace;--clock-color:#fff8e9;--clock-outline:1.2px #1a1930;--clock-weight:650;--clock-shadow:0 0 22px #fd9273}
+body[data-clock-style=theme][data-skin=space],body[data-clock-style=theme][data-skin=motion]{--clock-font:monospace;--clock-color:#cce8ff;--clock-outline:1.2px #152338;--clock-weight:650;--clock-shadow:0 0 25px #628affb5}
+body[data-clock-style=theme][data-skin=sunrise]{--clock-font:Georgia,serif;--clock-color:#fff6e1;--clock-outline:1.2px #52432a;--clock-weight:500;--clock-shadow:0 0 18px #ffd393}
+body[data-clock-style=outlined]{--clock-font:system-ui,sans-serif;--clock-color:white;--clock-outline:2px #070a10;--clock-weight:650;--clock-shadow:0 4px 10px #0008}
+body[data-clock-style=digital]{--clock-font:monospace;--clock-color:#c5faff;--clock-outline:1px #102030;--clock-weight:700;--clock-shadow:0 0 24px #57bcec}
+body[data-clock-style=classic]{--clock-font:Georgia,serif;--clock-color:#fff0cc;--clock-outline:1px #241d17;--clock-weight:500;--clock-shadow:0 2px 16px #0008}
+body .widgetDeck .clockCard .clock{font-family:var(--clock-font,system-ui)!important;color:var(--clock-color,var(--text))!important;-webkit-text-stroke:var(--clock-outline,0)!important;text-shadow:var(--clock-shadow,0 2px 5px #0005)!important;font-weight:var(--clock-weight,350)!important}
+body .widgetDeck .clockCard .clock .seconds{-webkit-text-stroke:0;color:var(--gold);text-shadow:0 1px 4px #0005}
+body.night .widgetDeck .clockCard .clock{color:#e1b985!important;text-shadow:none!important;-webkit-text-stroke:0!important}
+@media(max-height:600px){body .widgetDeck .clockCard .clock{font-size:clamp(95px,18vw,183px);letter-spacing:-.065em}}
+@media(max-width:730px){body .widgetDeck .clockCard .clock{font-size:clamp(69px,18.5vw,126px)}}
+/* Distinct motion for the six scenes. */
+body:is([data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]):not(.night) :is(.ambientFX,.sceneFX,.themeMotion){display:block}
+body[data-skin=winter] .ambientFX i{width:5px;height:5px;border-radius:50%;background:#f5fcff;box-shadow:0 0 5px #a4deff;animation:snowfall 13s linear infinite;top:-12%}
+body[data-skin=winter] .ambientFX i:nth-child(3n){width:9px;height:9px;filter:blur(1px)}
+@keyframes snowfall{0%{opacity:0;transform:translate3d(0,0,0)}15%{opacity:.95}45%{transform:translate3d(32px,55vh,0)}75%{transform:translate3d(-22px,94vh,0);opacity:.65}100%{opacity:0;transform:translate3d(34px,128vh,0)}}
+body[data-skin=spring] .ambientFX i{background:radial-gradient(ellipse at 25% 26%,#fff6f1,#f8a8c7 68%,#c56496);border-radius:85% 15% 70% 25%;width:11px;height:17px;animation:petals-v9 13s linear infinite}
+body[data-skin=lake] .ambientFX i{top:auto;bottom:11%;width:9px;height:9px;border-radius:50%;background:#f9f2ae;box-shadow:0 0 9px #d4ffc9;animation:float-bubble 19s linear infinite}
+body[data-skin=lake] .themeMotion i{left:36%;top:73%;width:31%;height:13%;border:1.6px solid #ddfff5b3;border-radius:50%;animation:lake-wave 7s ease-out infinite}
+body[data-skin=lake] .themeMotion i:nth-child(2){animation-delay:-1.7s;left:49%;top:78%}body[data-skin=lake] .themeMotion i:nth-child(3){animation-delay:-3.5s}body[data-skin=lake] .themeMotion i:nth-child(4){animation-delay:-5.2s;left:23%}
+body[data-skin=beach] .ambientFX i{top:25%;width:3px;height:3px;border-radius:50%;background:#fff5c7;box-shadow:0 0 5px #ffeca4;animation:twinkle 5s ease-in-out infinite}
+body[data-skin=beach] .ambientFX i:nth-child(even){top:50%}
+body[data-skin=beach] .themeMotion i{left:-9%;bottom:6%;width:98%;height:16%;border-top:2px solid #ebfffc83;border-radius:50%;animation:beach-wave 6s ease-in-out infinite alternate}
+body[data-skin=beach] .themeMotion i:nth-child(2){bottom:12%;animation-delay:-3s}body[data-skin=beach] .themeMotion i:nth-child(3){bottom:18%;animation-delay:-1.5s}body[data-skin=beach] .themeMotion i:nth-child(4){display:none}
+@keyframes beach-wave{0%{opacity:.05;transform:translateY(-2vh) scaleX(.85)}65%{opacity:.5}100%{opacity:.1;transform:translateY(3vh) scaleX(1.1)}}
+body[data-skin=autumn] .ambientFX i{width:15px;height:18px;background:linear-gradient(135deg,#ffd381,#e57843 65%,#a94630);border-radius:0;clip-path:polygon(50% 0,58% 23%,89% 10%,80% 42%,100% 58%,61% 70%,55% 100%,48% 75%,12% 68%,28% 44%,9% 15%,42% 28%);animation:maple-fall 11s linear infinite}
+@keyframes maple-fall{0%{opacity:0;transform:translate3d(0,0,0) rotate(10deg)}15%{opacity:.85}45%{transform:translate3d(65px,50vh,0) rotate(100deg)}70%{opacity:.75;transform:translate3d(30px,83vh,0) rotate(230deg)}100%{opacity:0;transform:translate3d(100px,130vh,0) rotate(340deg)}}
+body[data-skin=pilot] .ambientFX i{top:16%;height:3px;width:3px;border-radius:50%;background:#d4f7ff;box-shadow:0 0 6px 2px #7eb9ff;animation:twinkle 4s ease-in-out infinite}
+body[data-skin=pilot] .ambientFX i:nth-child(even){top:62%}body[data-skin=pilot] .ambientFX i:nth-child(3n){top:38%}
+body[data-skin=pilot] .themeMotion i{width:16%;height:1px;left:23%;top:13%;background:linear-gradient(90deg,transparent,#b0faff);animation:meteor 7s linear infinite}
+body[data-skin=pilot] .themeMotion i:nth-child(2){top:36%;left:42%;animation-delay:-3.5s}body[data-skin=pilot] .themeMotion i:nth-child(3){top:8%;left:65%;animation-delay:-1.5s}
+body[data-skin=pilot] .themeMotion i:nth-child(4){left:73%;top:19%;width:20%;height:44%;background:none;border:1px solid #70beff6e;border-radius:50%;animation:orbital-scan 5s ease-out infinite}
+@keyframes orbital-scan{0%{opacity:0;transform:scale(.65)}35%{opacity:.6}100%{opacity:0;transform:scale(1.3)}}
+body:is([data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]) .ambientFX i:nth-child(2n){animation-delay:-3.4s}body:is([data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]) .ambientFX i:nth-child(3n){animation-delay:-7.7s}body:is([data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]) .ambientFX i:nth-child(5n){animation-delay:-10.6s}
+/* Living portraits: isolated expression layers, timed winks, glints and blush. */
+.faceFX{display:none;position:absolute;inset:0;pointer-events:none;--fx:80%;--fy:22%;--frx:6.5%;--fry:13%;--left-eye-x:78%;--left-eye-y:19%;--right-eye-x:82%;--right-eye-y:18%;--mouth-y:25%;--cheek-y:23%;--cat-x:60%;--cat-y:80%;--cat-rx:8%;--cat-ry:10%}
+body:is([data-skin=hello],[data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess],[data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]):not(.night) .faceFX{display:block}
+.faceAlt,.catAlt{position:absolute;inset:0;background-size:100% 100%;background-position:center;opacity:0;display:none}
+.faceAlt{-webkit-mask-image:radial-gradient(ellipse var(--frx) var(--fry) at var(--fx) var(--fy),#000 63%,transparent 100%);mask-image:radial-gradient(ellipse var(--frx) var(--fry) at var(--fx) var(--fy),#000 63%,transparent 100%);animation:soft-expression 14s ease-in-out infinite}
+.catAlt{-webkit-mask-image:radial-gradient(ellipse var(--cat-rx) var(--cat-ry) at var(--cat-x) var(--cat-y),#000 62%,transparent 100%);mask-image:radial-gradient(ellipse var(--cat-rx) var(--cat-ry) at var(--cat-x) var(--cat-y),#000 62%,transparent 100%);animation:cat-expression 14s ease-in-out infinite}
+@keyframes soft-expression{0%,19%,22%,49%,52%,73%,94%,100%{opacity:0}20%,21%,50%,51%{opacity:1}78%,88%{opacity:1}}
+@keyframes cat-expression{0%,12%,42%,60%,93%,100%{opacity:0}18%,34%,69%,86%{opacity:1}}
+.eyeGlint{position:absolute;width:.43%;height:.86%;min-width:2px;min-height:2px;border-radius:50%;background:radial-gradient(circle,#fff,#d9f4ff 40%,#e3bcff00 80%);box-shadow:0 0 6px #fff9;transform:translate(-50%,-50%);animation:eye-glint 5.5s ease-in-out infinite;opacity:0}
+.eyeLeft{left:var(--left-eye-x);top:var(--left-eye-y)}.eyeRight{left:var(--right-eye-x);top:var(--right-eye-y);animation-delay:-.24s}
+@keyframes eye-glint{0%,48%,86%,100%{opacity:0;scale:.7}55%,68%{opacity:.95;scale:1.3}}
+.blush{position:absolute;width:2.4%;height:3.6%;border-radius:50%;top:var(--cheek-y);background:radial-gradient(ellipse,#f7768d61,transparent 75%);filter:blur(2px);opacity:0;animation:blush-bloom 14s ease-in-out infinite;transform:translate(-50%,-50%)}
+.blushLeft{left:calc(var(--fx) - 2.3%)}.blushRight{left:calc(var(--fx) + 2.3%)}
+@keyframes blush-bloom{0%,60%,100%{opacity:0}78%,88%{opacity:.85}}
+.faceSpark{position:absolute;left:calc(var(--fx) - 5.7%);top:calc(var(--fy) + 10%);font-size:clamp(12px,1.8vw,24px);font-style:normal;color:#fff1ea;text-shadow:0 0 8px #ffe7fd;opacity:0;animation:face-spark 14s ease-in-out infinite}
+@keyframes face-spark{0%,52%,94%,100%{opacity:0;transform:scale(.6) rotate(0)}76%{opacity:1;transform:scale(1.15) rotate(25deg)}88%{opacity:.55;transform:scale(.8) rotate(45deg)}}
+body[data-skin=hello] .faceFX{--fx:80%;--fy:29%;--left-eye-x:76.9%;--left-eye-y:25.5%;--right-eye-x:82.1%;--right-eye-y:21.4%;--cheek-y:29%}
+body[data-skin=kawaii] .faceFX{--fx:80%;--fy:36%;--frx:9.5%;--fry:21%;--left-eye-x:74.4%;--left-eye-y:36%;--right-eye-x:83.1%;--right-eye-y:29%;--cheek-y:39%;--cat-x:60%;--cat-y:80%;--cat-rx:8%;--cat-ry:13%}
+body[data-skin=kawaii] :is(.faceAlt,.catAlt){display:block;background-image:url(kawaii-expression.webp)}
+body[data-skin=cafe] .faceFX{--fx:80.5%;--fy:35%;--frx:8.8%;--fry:19%;--left-eye-x:77%;--left-eye-y:31%;--right-eye-x:83%;--right-eye-y:28%;--cheek-y:37%;--cat-x:49%;--cat-y:78%;--cat-rx:6.8%;--cat-ry:12%}
+body[data-skin=cafe] :is(.faceAlt,.catAlt){display:block;background-image:url(cafe-expression.webp)}
+body[data-skin=jade] .faceFX{--fx:81%;--fy:24%;--frx:6.5%;--fry:13%;--left-eye-x:78.8%;--left-eye-y:21%;--right-eye-x:83.4%;--right-eye-y:19%;--cheek-y:26%}
+body[data-skin=jade] .faceAlt{display:block;background-image:url(jade-expression.webp)}
+body[data-skin=goddess] .faceFX{--fx:85.5%;--fy:27%;--frx:6.5%;--fry:13%;--left-eye-x:83.3%;--left-eye-y:24%;--right-eye-x:87.5%;--right-eye-y:24%;--cheek-y:29%}
+body[data-skin=goddess] .faceAlt{display:block;background-image:url(goddess-expression.webp)}
+body[data-skin=winter] .faceFX{--fx:83.8%;--fy:20%;--frx:5.5%;--fry:12%;--left-eye-x:82.1%;--left-eye-y:17.2%;--right-eye-x:85.4%;--right-eye-y:17.6%;--cheek-y:21%}
+body[data-skin=spring] .faceFX{--fx:84.1%;--fy:22%;--frx:5.5%;--fry:12%;--left-eye-x:82.3%;--left-eye-y:18%;--right-eye-x:85.7%;--right-eye-y:17.9%;--cheek-y:22%}
+body[data-skin=lake] .faceFX{--fx:78.5%;--fy:25%;--frx:5.2%;--fry:11%;--left-eye-x:76.9%;--left-eye-y:21%;--right-eye-x:80.2%;--right-eye-y:20%;--cheek-y:25%}
+body[data-skin=beach] .faceFX{--fx:88.1%;--fy:17%;--frx:5.4%;--fry:11%;--left-eye-x:86.7%;--left-eye-y:14.5%;--right-eye-x:89.5%;--right-eye-y:14.4%;--cheek-y:18%}
+body[data-skin=autumn] .faceFX{--fx:86.2%;--fy:21%;--frx:5.8%;--fry:13%;--left-eye-x:84.6%;--left-eye-y:17%;--right-eye-x:87.9%;--right-eye-y:17.5%;--cheek-y:23%}
+body[data-skin=pilot] .faceFX{--fx:90%;--fy:21%;--frx:5.7%;--fry:13%;--left-eye-x:88.5%;--left-eye-y:16.7%;--right-eye-x:91.8%;--right-eye-y:16%;--cheek-y:22%}
+body[data-skin=winter] .faceAlt{display:block;background-image:url(winter-expression.webp)}
+body[data-skin=spring] .faceAlt{display:block;background-image:url(spring-expression.webp)}
+body[data-skin=lake] .faceAlt{display:block;background-image:url(lake-expression.webp)}
+body[data-skin=beach] .faceAlt{display:block;background-image:url(beach-expression.webp)}
+body[data-skin=autumn] .faceAlt{display:block;background-image:url(autumn-expression.webp)}
+body[data-skin=pilot] .faceAlt{display:block;background-image:url(pilot-expression.webp)}
+/* Eye sparkle and blush are deliberately very small, as the Echo is a 5” screen. */
+@media(prefers-reduced-motion:reduce){.faceFX{display:none!important}}
+/* Keep the full portrait visible on narrower desktop/phone screens while
+   maintaining exact alignment between the face keyframe and its backdrop. */
+@media(max-aspect-ratio: 2/1){
+ body:is([data-skin=hello],[data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess],[data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]) .bgLayer{background-position:right center}
+ body:is([data-skin=hello],[data-skin=kawaii],[data-skin=cafe],[data-skin=jade],[data-skin=goddess],[data-skin=winter],[data-skin=spring],[data-skin=lake],[data-skin=beach],[data-skin=autumn],[data-skin=pilot]) .sceneFX{left:auto;right:0;transform:translateY(-50%)}
+}
+/* Echo optimization: no inactive portrait animation, no unnecessary blur,
+   and no empty alarm card on the clock. */
+body:not([data-widget=homeClock]):not(.clock-focus) :is(.sceneFX,.ambientFX){display:none!important}
+.clockFoot.hidden{display:none!important}
+@media(max-height:600px){
+ .widgetDeck .page{backdrop-filter:none!important}
+ .ambientFX i:nth-child(n+15){display:none}
+ .eyeGlint{box-shadow:0 0 3px #fff7}
+ .blush{filter:none}
+ .themeMotion i{will-change:transform,opacity}
+}
+/* Retain natural eye highlights rather than oversized floating light spots. */
+body[data-skin=winter] .faceFX{--left-eye-x:81.9%;--left-eye-y:19.7%;--right-eye-x:85.1%;--right-eye-y:20%;--cheek-y:22.4%}
+.eyeGlint{width:.21%;height:.42%;min-width:1px;min-height:1px;box-shadow:0 0 2px #fff9}

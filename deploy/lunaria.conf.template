@@ -1,0 +1,21 @@
+# Lunaria Smart Display — sitio independiente
+server {
+    listen @PORT@;
+    server_name _;
+    root /var/www/lunaria-smart-display/current;
+    index index.html;
+    autoindex off;
+    server_tokens off;
+    add_header X-Content-Type-Options nosniff always;
+    add_header Referrer-Policy strict-origin-when-cross-origin always;
+    # No imponer X-Frame-Options en recursos de Studio: utiliza iframe srcdoc.
+    location = /index.html {
+        add_header Cache-Control "no-cache" always;
+        add_header X-Content-Type-Options nosniff always;
+        add_header Referrer-Policy strict-origin-when-cross-origin always;
+    }
+    location / {
+        try_files $uri $uri/ =404;
+    }
+    location ~ /\. { deny all; }
+}

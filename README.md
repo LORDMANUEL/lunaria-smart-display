@@ -56,4 +56,3 @@ En [guía Debian](docs/DEBIAN.md) encontrarás HTTPS, dispositivos y diagnóstic
 - Spotify, YouTube, TikTok y ChatGPT controlan su acceso, reproducción y limitaciones. No se eluden sus restricciones.
 - Los datos se guardan en el navegador y están separados por origen (IP, puerto o dominio). No se sincronizan entre dispositivos.
 - El proyecto se publica para poder clonarlo e instalarlo; la licencia general de redistribución del código y arte original queda por definir. Las dependencias conservan sus propias licencias.
-/usr/local/bin/apt-get

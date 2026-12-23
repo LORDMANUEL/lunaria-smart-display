@@ -1,0 +1,70 @@
+/* V5 | Full themes, compact app drawer. */
+#openApps{background:var(--gold);color:#182235;border-color:transparent;font-weight:750}
+#openApps svg{width:19px;height:19px;fill:currentColor}
+.footer{display:none}
+.wrap{padding:clamp(12px,2vw,30px);gap:12px;justify-content:center}
+.main{flex:1;align-items:stretch}
+.content{min-height:0;gap:8px}
+.clockCard{min-height:290px}
+.appsHeading{margin-bottom:5px}
+.iconGrid{grid-template-columns:repeat(auto-fit,minmax(58px,1fr));gap:8px;margin:8px 0}
+#appGrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.iconGrid button.appTile,.customAppItem button.appTile{width:100%;aspect-ratio:1;max-height:84px;min-height:48px;padding:6px;display:grid;place-items:center;justify-content:center;border-radius:15px;background:var(--tile-bg,rgba(255,255,255,.06));border:1px solid var(--line);box-shadow:0 3px 10px #0001;position:relative}
+.iconGrid button.appTile:active{transform:scale(.96)}
+.iconGrid button.appTile:hover{border-color:var(--gold);background:var(--panel2)}
+.tileGlyph{display:grid;place-items:center;width:clamp(34px,6vw,54px);height:clamp(34px,6vw,54px);border-radius:14px;color:white;font-size:32px;font-weight:750;line-height:1;background:#30465c}
+.tileGlyph svg{width:90%;height:90%}
+.radioGlyph{background:linear-gradient(145deg,#af85f2,#6b4acb)}
+.youtubeGlyph{background:#e52535}.spotifyGlyph{background:#101d18}.aiGlyph{background:#1f7064}
+.browserGlyph{background:linear-gradient(145deg,#55c6ed,#337bca);font-size:44px}.alarmGlyph{background:linear-gradient(145deg,#ffcd7a,#dd8f45);font-size:27px}
+.settingsGlyph{background:linear-gradient(145deg,#8da6ba,#58697a)}.addGlyph{background:transparent;border:2px dashed var(--muted);color:var(--muted);font-weight:300}
+.customGlyph{background:linear-gradient(145deg,#486da4,#835cbc);font-size:19px}
+.customAppTiles{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:0}
+.customAppItem{display:block}.customAppItem .deleteApp{position:absolute;right:0;top:0;width:30px;min-width:30px;height:30px;min-height:30px;border-radius:50%;padding:0;background:#af3447;color:white;z-index:1;display:grid;place-items:center}
+.favoritesPanel{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--tile-bg,#ffffff08);font-size:13px;margin-top:8px}
+.favoritesPanel summary{cursor:pointer;font-weight:650}
+.themePicker{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin:8px 0}
+.themePicker button{min-width:0;min-height:56px;flex-direction:column;gap:3px;padding:5px 2px;background:var(--tile-bg,#ffffff09);border-radius:9px}
+.themePicker small{font-size:11px}.swatch{width:100%;height:25px;border-radius:5px;background-size:cover;background-position:center}
+.autoSwatch{background:linear-gradient(120deg,#f4d7e8,#4c96a6,#1f3357);color:white;display:grid;place-items:center}
+.moonSwatch{background-image:url(moon-lake.webp)}.animeSwatch{background-image:url(hello-anime.webp)}.sunriseSwatch{background-image:url(sunrise.webp)}.cyberSwatch{background-image:url(cyberpunk.webp)}.inkSwatch{background-image:url(ink-zen.webp)}
+body[data-skin="hello"]:not(.night),body[data-skin="ink"]:not(.night),body[data-skin="sunrise"]:not(.night){color-scheme:light;--text:#23383d;--muted:#4e6266;--gold:#8f683d;--teal:#285f53;--line:#8caaa779;--panel:#f6f6ef;--panel2:#eef4f0;--tile-bg:#ffffff8c}
+body[data-skin="hello"]:not(.night){--text:#23334d;--muted:#52677f;--gold:#a47931;--line:#9caec77a;--panel:#fff9fa;--panel2:#f4ecf3;--teal:#3d807c}
+body[data-skin="sunrise"]:not(.night){--text:#3d382b;--muted:#6b5b44;--gold:#8a5c25;--line:#c0aa8277;--panel:#fff9ee;--panel2:#f4e9d4;--teal:#487568}
+body[data-skin="hello"]:not(.night) .bgShade{background:linear-gradient(90deg,#f7f5ffc0,#ecf2ff55)}
+body[data-skin="ink"]:not(.night) .bgShade{background:#fbf7e635}
+body[data-skin="sunrise"]:not(.night) .bgShade{background:#ffedd33a}
+body[data-skin="hello"]:not(.night) .clockCard,body[data-skin="ink"]:not(.night) .clockCard,body[data-skin="sunrise"]:not(.night) .clockCard{background:#fffcf1ba;border-color:var(--line);box-shadow:0 12px 30px #5c625a26}
+body[data-skin="hello"]:not(.night) .content,body[data-skin="ink"]:not(.night) .content,body[data-skin="sunrise"]:not(.night) .content{background:#fffdf0d6;border-color:var(--line);box-shadow:0 14px 35px #5a625b28}
+body[data-skin="hello"]:not(.night) .clockCard{background:linear-gradient(140deg,#fffdf6d9,#eef3ff9c)}
+body[data-skin="hello"]:not(.night) .content{background:#fffbffd9}
+body[data-skin="hello"]:not(.night) .station,body[data-skin="ink"]:not(.night) .station,body[data-skin="sunrise"]:not(.night) .station{background:linear-gradient(145deg,#ffffffd9,var(--panel2));border-color:var(--line);box-shadow:0 5px 12px #555b5420}
+body:is([data-skin="hello"],[data-skin="ink"],[data-skin="sunrise"]):not(.night) :is(.clockFoot,.clockMode,.headRight button,.presetList button,.playerBar button,.addAppForm,.settingGroup,.field input,.field select){background:#fffdf4b8;color:var(--text);border-color:var(--line)}
+body:is([data-skin="hello"],[data-skin="ink"],[data-skin="sunrise"]):not(.night) :is(.label,.brand small,.date,.clockFoot small,.clockFoot button,#radioState,.clockMode){color:var(--muted)}
+body:is([data-skin="hello"],[data-skin="ink"],[data-skin="sunrise"]):not(.night) .clock{text-shadow:none}
+body:is([data-skin="hello"],[data-skin="ink"],[data-skin="sunrise"]):not(.night) .presetList button.selected{background:#cfe8de;border-color:var(--teal);color:var(--teal)}
+body:is([data-skin="hello"],[data-skin="ink"],[data-skin="sunrise"]):not(.night) .presetIcon{color:#37635c;background:#a1c4ba50}
+body:is([data-skin="hello"],[data-skin="ink"],[data-skin="sunrise"]):not(.night) button.primary,body:is([data-skin="hello"],[data-skin="ink"],[data-skin="sunrise"]):not(.night) #openApps{background:#f2c96c;color:#47361a;border-color:#d9ae56}
+body:is([data-skin="hello"],[data-skin="ink"],[data-skin="sunrise"]):not(.night) .moon:after{background:#f5f3e6}
+body[data-skin="ink"]:not(.night) .clock{font-family:Georgia,serif;font-weight:600;letter-spacing:-.05em}
+body[data-skin="cyber"]:not(.night){--text:#d7f8ff;--muted:#a0b9c7;--gold:#ffbf72;--teal:#7be8ff;--blue:#9be4ff;--line:#75cbe047;--panel:#101e2b;--panel2:#182c3d;--tile-bg:#2a4e644b}
+body[data-skin="cyber"] .bgShade{background:linear-gradient(90deg,#06152265,#06152285)}
+body[data-skin="cyber"]:not(.night) .clock{font-family:monospace;font-weight:700;letter-spacing:-.09em;color:#a2f2ff;text-shadow:0 0 25px #40c9f0a0}
+body[data-skin="cyber"]:not(.night) .clockCard,body[data-skin="cyber"]:not(.night) .content{border-color:#6bc4df65;background:#0c192cbb;box-shadow:0 10px 35px #020b1e8a}
+body:not(.night)[data-skin="hello"] .clock-focus .clockCard{background:none}
+body.clock-focus:is([data-skin="hello"],[data-skin="ink"],[data-skin="sunrise"]):not(.night) .clockCard{background:#fffdf14d;box-shadow:none}
+body.clock-focus.hello-scene:not(.night) .bgShade{background:linear-gradient(90deg,#fbf6f2c4,#fcfcfb11)}
+body.night .bgShade{background:#02060dc9}
+@media(min-width:731px){.wrap{height:100vh;height:100dvh;min-height:0;max-height:100dvh}.main{min-height:0}.content{max-height:none;overflow:hidden}.page.active{overflow:auto;scrollbar-width:thin}.clockCard{min-height:0}.clock-focus .main{display:flex;flex:1}.clock-focus .clockCard{flex:1;min-height:0}}
+@media(min-width:731px) and (max-height:600px){.wrap{padding:10px 14px;gap:8px}.main{grid-template-columns:minmax(270px,1.05fr) minmax(320px,.95fr)}.clockCard{padding:17px}.content{padding:11px}.clock{font-size:clamp(75px,11vw,118px)}.iconGrid button.appTile{max-height:70px}.tileGlyph{width:44px;height:44px;font-size:27px}.appTile .alarmGlyph{font-size:22px}.appTile .browserGlyph{font-size:35px}.appTile .customGlyph{font-size:18px}}
+@media(max-width:730px){.wrap{height:auto}.iconGrid button.appTile{max-height:73px}.themePicker{grid-template-columns:repeat(3,1fr)}.clockCard{min-height:230px}.headRight button{min-width:42px;min-height:40px}#openApps span{display:inline}.clockTop{gap:5px}.clockMode{font-size:9px;padding:7px}}
+/* The app frame always uses a dark palette for reliable readability. */
+.dialog{--text:#f4f6f9;--muted:#bac5cd;--line:#415773;--panel2:#17212c;--gold:#f1d6a4;--tile-bg:#101822;color:var(--text);color-scheme:dark}
+.dialog .field input{background:#0c1727!important;color:#f4f6f9!important}
+/* Keep every application hit target truly square, even on wide monitors. */
+.iconGrid{justify-items:center;align-items:start}
+.iconGrid button.appTile,.customAppItem button.appTile{width:min(100%,84px);height:auto;aspect-ratio:1;max-height:none}
+.customAppItem{width:min(100%,84px)}
+@media(min-width:731px) and (min-height:601px){.wrap{max-width:1250px}.main{flex:0 1 auto;height:min(560px,72vh)}.clock-focus .main{flex:0 1 auto;height:min(620px,80vh)}}
+@media(min-width:731px) and (max-height:600px){.iconGrid button.appTile,.customAppItem button.appTile,.customAppItem{width:min(100%,68px)}}
+.bgLayer.visible:first-child{will-change:auto}

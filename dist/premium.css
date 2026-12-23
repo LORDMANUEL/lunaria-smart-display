@@ -1,0 +1,166 @@
+/* Lunaria smart display — mobile-safe, 2:1-first treatment. */
+:root{
+  --bg:#070b12;--panel:#101822;--panel2:#17212c;--text:#f4f6f9;
+  --muted:#bac5cd;--line:rgba(221,239,255,.14);--gold:#f1d6a4;
+  --teal:#91ddca;--blue:#adc7e6;--pad:clamp(12px,2.4vw,32px);
+}
+html{min-height:100%;background:#070b12}
+body{position:relative;background:linear-gradient(90deg,rgba(4,13,24,.60),rgba(8,16,26,.73)),url('moon-lake.webp') center center/cover fixed no-repeat,#091526;color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 29% 42%,transparent 10%,rgba(1,7,15,.3) 85%);z-index:-1}
+.wrap{max-width:1440px;min-height:100vh;min-height:100dvh;justify-content:center;gap:18px;padding:clamp(18px,3vw,42px)}
+.head{padding:0 4px;gap:8px}
+.brand{gap:11px;letter-spacing:.12em;line-height:1}
+.brand strong{font-size:18px;font-weight:720;letter-spacing:.15em}
+.brand small{display:block;font-size:10px;font-weight:650;letter-spacing:.24em;color:#bdc9ce;margin-top:4px}
+.moon{height:40px;width:40px;background:linear-gradient(135deg,#fff1cc,#c2a26c);box-shadow:0 0 20px #e2b87a37}
+.moon:after{background:#172632;left:12px;top:-6px;width:35px;height:35px}
+.headRight{gap:8px}
+.headRight button{height:39px;min-height:39px;border:1px solid rgba(213,231,246,.16);background:rgba(13,24,36,.62);border-radius:12px;box-shadow:0 4px 12px #0002;font-size:14px;min-width:39px}
+.status{font-size:12px;margin-right:6px}
+.status i{width:6px;height:6px;box-shadow:0 0 10px #a8e8be55}
+.main{flex:0 0 auto;grid-template-columns:minmax(266px,1.04fr) minmax(352px,.96fr);min-height:0;gap:16px}
+.clockCard{min-height:440px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;background:linear-gradient(155deg,rgba(8,20,31,.50),rgba(5,12,21,.18));border:1px solid rgba(217,233,245,.15);border-radius:28px;padding:28px;box-shadow:0 14px 42px #01060e5b}
+.clockCard:before,.clockCard:after{display:none}
+.clockTop{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.clockMode{font-size:10px;letter-spacing:.16em;color:#d4dee3;background:#10203199;border:1px solid #dbe6ee21;padding:8px 11px;border-radius:24px;white-space:nowrap}
+.greeting{font-size:18px;font-weight:500;letter-spacing:.01em;color:var(--gold)}
+.clock{font-size:clamp(86px,10vw,156px);line-height:1;font-weight:350;letter-spacing:-.085em;text-shadow:0 3px 26px rgba(0,0,0,.35)}
+.seconds{font-size:.23em;margin-left:10px;font-weight:500;color:var(--gold);letter-spacing:0}
+.date{font-size:clamp(17px,2vw,26px);font-weight:450;text-transform:none;margin-left:4px;color:#c4d1d9}
+.clockFoot{background:rgba(9,20,30,.54);border:1px solid rgba(222,234,247,.13);padding:13px 14px;margin:0;border-radius:16px;gap:10px}
+.clockFoot strong{font-size:16px;font-weight:650}
+.clockFoot small{font-size:13px;color:#b8c7d3}
+.clockFoot button{border-radius:12px;min-height:42px;background:#d6e3f01a;color:#e5edf4;border-color:rgba(225,237,248,.15);font-size:14px}
+.content{background:rgba(13,22,33,.86);border:1px solid rgba(228,241,251,.13);border-radius:28px;box-shadow:0 12px 46px #01050b70;backdrop-filter:blur(14px);padding:19px;gap:14px}
+.tabs{background:rgba(0,5,11,.5);padding:5px;border:1px solid rgba(230,239,245,.09);border-radius:15px;gap:4px;flex-wrap:nowrap}
+.tabs button{border:1px solid transparent;min-width:0;background:transparent;font-size:14px;padding:9px 8px;min-height:40px;border-radius:11px;color:#b9c6cf;font-weight:600}
+.tabs button.active{background:linear-gradient(150deg,#2d3c4c,#243541);border-color:#c9deef20;color:#f9fbff;box-shadow:0 4px 9px #0004}
+.label{font-size:11px;font-weight:750;letter-spacing:.16em;color:#98aabd}
+.station{position:relative;overflow:hidden;padding:16px 15px;margin:10px 0 15px;gap:15px;background:linear-gradient(120deg,rgba(37,62,75,.95),rgba(29,43,56,.78));border-color:rgba(172,210,224,.18);border-radius:20px;box-shadow:0 6px 16px #0003;min-height:96px}
+.art{width:70px;height:70px;border-radius:16px;position:relative;overflow:hidden;background:radial-gradient(circle at 28% 24%,#f4dfad,#718b9b 31%,#2e475b 48%,#0f2438 78%);box-shadow:0 5px 15px #02070e66;color:white}
+.art span{z-index:1;font-size:24px;text-shadow:0 2px 10px #0005}
+.record{border-radius:50%;border:1px solid rgba(247,231,190,.65);width:52px;height:52px;position:absolute;box-shadow:inset 0 0 0 3px #17283855,inset 0 0 0 7px #b9c1bd2b,inset 0 0 0 12px #162f476b}
+.station .grow{z-index:1}
+.station h2{font-size:24px;font-weight:650;letter-spacing:-.03em;margin-bottom:5px}
+.station p{font-size:13px}
+#radioState{font-size:12px;color:#e8cf9f;margin-top:5px;white-space:nowrap}
+.play{width:53px;height:53px;min-height:53px;min-width:53px;padding:0;position:relative;z-index:1;font-size:20px;border:0;box-shadow:0 5px 16px #01060a50}
+.wave{position:absolute;right:4px;bottom:0;height:54px;display:flex;gap:3px;align-items:flex-end;opacity:.10;pointer-events:none}
+.wave i{display:block;width:3px;height:8px;background:#acddd8;border-radius:20px}
+.wave i:nth-child(3n){height:28px}.wave i:nth-child(4n){height:44px}.wave i:nth-child(5n){height:20px}.wave i:nth-child(7n){height:38px}
+.station.is-playing .wave{opacity:.36}
+.station.is-playing .wave i{animation:wave 1.6s ease-in-out infinite alternate}
+.station.is-playing .wave i:nth-child(2n){animation-delay:-.5s}
+.station.is-playing .wave i:nth-child(3n){animation-delay:-1s}
+@keyframes wave{to{transform:scaleY(.25)}}
+.presetList{gap:8px}
+.presetList button{position:relative;min-height:54px;border-radius:14px;background:rgba(231,239,245,.055);border-color:rgba(219,232,243,.11);font-size:14px;font-weight:600;display:flex;align-items:center;padding:9px 11px;color:#d9e3ec}
+.presetList button.selected{background:#9dd9c81b;border-color:#9dd9c75c;color:#b1ebdf}
+.presetIcon{width:28px;height:28px;display:grid;place-items:center;flex:none;font-size:15px;background:#b8d5e315;border-radius:9px;color:#d6e2eb}
+.presetList .selected .presetIcon{background:#a4e7d32a;color:#a8ebd7}
+.presetLabel{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.playerBar{margin-top:14px}
+.playerBar input{height:28px}
+.playerBar button{background:#ffffff0b;min-height:43px;font-size:13px;border-radius:12px}
+.notice{font-size:12px;line-height:1.35}
+.footer{padding:0 4px;font-size:11px;color:#b7c0c8;letter-spacing:.075em}
+.quick{gap:8px}
+.quick a.tap,.quick button{background:rgba(16,24,35,.82);font-size:14px;border:1px solid #dfeef21a;border-radius:13px;min-height:43px;gap:10px;color:#e2e8ed;padding:8px 16px;box-shadow:0 4px 12px #0003}
+.serviceLogo{height:23px;min-width:23px;display:inline-flex;align-items:center;justify-content:center;line-height:1;font-size:17px}
+.serviceLogo.sp{color:#66dca4}.serviceLogo.yt{color:#ff7079}.serviceLogo.ai{color:#dfe8f3}
+.night{background:linear-gradient(90deg,#03070ccc,#020408e8),url('moon-lake.webp') center/cover fixed no-repeat,#030508}
+.night .clockCard{background:#05090cbd}.night .content,.night .station{background:#090e14db}
+.clock-focus .content,.clock-focus .footer,.clock-focus #goAlarm,.clock-focus .clockMode{display:none}
+.clock-focus .main{display:block}
+.clock-focus .clockCard{min-height:65vh;background:#07132250;text-align:center;border:0;box-shadow:none;align-items:center;justify-content:center;gap:16px}
+.clock-focus .clock{font-size:clamp(100px,16vw,230px)}
+.clock-focus .clockFoot{border:0;background:transparent;justify-content:center;margin-top:10px}
+.clock-focus .clockTop{justify-content:center}
+@media(min-width:731px) and (max-height:600px){
+  .wrap{padding:13px 18px;gap:10px;justify-content:space-between}
+  .headRight button{min-height:35px;height:35px;padding:5px 10px}
+  .moon{height:34px;width:34px}.moon:after{height:30px;width:30px;left:10px;top:-6px}
+  .brand strong{font-size:16px}.brand small{font-size:9px}
+  .main{gap:12px;grid-template-columns:minmax(275px,1fr) minmax(340px,1fr)}
+  .clockCard{min-height:325px;padding:19px;border-radius:23px}
+  .clock{font-size:clamp(84px,11vw,118px)}
+  .clockFoot{padding:10px;border-radius:13px}.clockFoot button{min-height:39px}
+  .content{padding:11px;gap:9px;border-radius:23px}
+  .tabs{padding:3px}.tabs button{min-height:37px;padding:7px 5px;font-size:13px}
+  .station{min-height:76px;margin:7px 0 8px;padding:9px;gap:11px;border-radius:16px}
+  .art{width:52px;height:52px;border-radius:13px}.record{width:44px;height:44px}
+  .station h2{font-size:20px}.station p{font-size:12px}.play{width:44px;height:44px;min-width:44px;min-height:44px}
+  .presetList{gap:6px}.presetList button{min-height:43px;padding:5px 8px;font-size:13px;border-radius:11px}
+  .presetIcon{width:25px;height:25px;border-radius:8px;font-size:13px}
+  .playerBar{margin-top:8px}.playerBar button{min-height:35px;padding:6px 8px}
+  .quick a.tap{min-height:36px;font-size:13px;padding:5px 10px}
+  .clock-focus .clockCard{min-height:75vh}
+}
+@media(max-width:730px){
+  .wrap{padding:12px;gap:11px;justify-content:flex-start}
+  .main{grid-template-columns:1fr;gap:10px}
+  .clockCard{padding:21px;min-height:255px}
+  .clock{font-size:clamp(88px,19vw,140px)}
+  .content{min-height:320px;padding:13px;gap:10px}
+  .brand small{font-size:9px}.brand strong{font-size:15px}.moon{width:32px;height:32px}
+  .headRight button span{display:none}.headRight button{min-width:37px;padding:6px 9px}
+  .footer{justify-content:center}.footer span:last-child{font-size:10px}
+  .quick{justify-content:center}.quick a.tap{padding:7px 12px;font-size:13px}
+  .clock-focus .clockCard{min-height:76vh}
+}
+@media(prefers-reduced-motion:reduce){.station.is-playing .wave i{animation:none}}
+/* V3: mini app launcher, stays in the same document. */
+.appTiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:9px 0}
+button.appTile{min-width:0;min-height:64px;justify-content:flex-start;gap:8px;padding:8px;background:rgba(255,255,255,.065);font-size:14px;border-radius:14px;text-align:left}
+.appTile span:last-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.appTile small{display:block;font-size:10px;color:var(--muted);font-weight:400;margin-top:4px;overflow:hidden;text-overflow:ellipsis}
+.appGlyph{width:29px;height:29px;min-width:29px;border-radius:9px;display:grid;place-items:center;font-size:16px;background:#ffffff15}.youtube .appGlyph{color:#ff8794}.spotify .appGlyph{color:#76dfae}.chatgpt .appGlyph{color:#b7d8f3}
+.dialog{padding:12px;background:rgba(2,6,13,.88);backdrop-filter:blur(9px);z-index:23}
+.dialogBox.launcherBox{width:min(1150px,100%);height:min(720px,96vh);max-height:96vh;display:flex;flex-direction:column;gap:12px;overflow:hidden;padding:14px;border-radius:23px;background:linear-gradient(145deg,#15283b,#0a1421);border:1px solid #415773;box-shadow:0 20px 70px #0009}
+.launcherHeader{display:flex;align-items:center;gap:10px;flex:none}
+.launcherHeader button{min-height:42px;min-width:42px;font-size:14px;border-radius:12px}
+.launcherTitle h2{font-size:21px;margin:0;line-height:1.1}.launcherTitle span{color:var(--muted);font-size:12px}
+.launcherBody{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(260px,1fr);gap:12px;flex:1;min-height:0}
+#embedBox{display:flex;align-items:center;justify-content:center;min-height:210px;min-width:0;border-radius:17px;background:#05090f;border:1px solid #34465a;overflow:hidden}
+.launcherBox iframe{width:100%;height:100%;min-height:200px;margin:0;border-radius:0;display:block}
+.launcherSide{display:flex;flex-direction:column;gap:6px;overflow:auto;min-height:0;min-width:0;padding:8px;background:#0d1b2a;border-radius:16px;border:1px solid #253b53}
+.launcherInput{margin:3px 0}.launcherInput input{font-size:14px;min-height:39px;padding:8px}.launcherInput button{font-size:13px;min-height:39px;padding:7px 10px}
+.saveLaunch{min-height:36px;background:#20384c;font-size:12px;justify-content:flex-start}
+.launcherItems{display:grid;gap:5px;min-height:38px}.launcherItems button{justify-content:flex-start;text-align:left;white-space:normal;font-size:13px;min-height:40px;padding:8px;line-height:1.25}.launcherItems button.selected{background:#284b4c;border-color:#72c9b2;color:#c7f0e3}
+.launcherFoot{margin-top:auto}.launcherFoot a.tap{font-size:13px;min-height:37px;width:100%;background:#ffffff0c}.launcherFoot .notice{font-size:11px;margin-top:6px}
+.chatGuide{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:25px;text-align:center;max-width:500px}.chatGuide h2{font-size:26px;margin:.5em}.chatGuide p{font-size:15px;color:var(--muted);line-height:1.4}.chatGuide .guideIcon{font-size:45px;color:var(--gold)}.chatGuide a{margin-top:5px}
+@media(min-width:731px) and (max-height:600px){.dialogBox.launcherBox{height:calc(100vh - 20px);max-height:calc(100vh - 20px);padding:9px;gap:7px;border-radius:19px}.launcherHeader button{min-height:36px;min-width:36px}.launcherTitle h2{font-size:19px}.launcherBody{gap:8px;grid-template-columns:minmax(0,1.8fr) minmax(230px,1fr)}.launcherSide{padding:7px;gap:5px}.saveLaunch{min-height:34px}.appTile small{display:none}button.appTile{min-height:43px;font-size:12px;padding:5px;gap:5px}.appGlyph{height:24px;width:24px;min-width:24px}}
+@media(max-width:730px){.dialogBox.launcherBox{height:94vh;padding:9px;overflow:auto}.launcherBody{display:flex;flex-direction:column;min-height:0;flex:none}.launcherSide{overflow:visible}.launcherHeader{flex:none}.launcherBox iframe{height:260px}#embedBox{min-height:220px}.appTile small{display:none}button.appTile{font-size:12px;min-height:46px;padding:5px;gap:5px}.appGlyph{height:24px;width:24px;min-width:24px}}
+.chatMode .launcherBody{display:block}.chatMode #embedBox{height:100%}
+/* V4.0 ambient and home controls */
+body{isolation:isolate;background:#08131e}
+body:before{display:none}
+.bgLayer,.bgVideo,.bgShade{position:fixed;inset:0;width:100%;height:100%;z-index:-3;pointer-events:none}
+.bgLayer{background-position:center;background-size:cover;background-repeat:no-repeat;opacity:0;transition:opacity 1.6s ease;will-change:opacity}
+.bgLayer.visible{opacity:1}.bgVideo{z-index:-2;object-fit:cover}
+.bgShade{z-index:-1;background:linear-gradient(90deg,rgba(4,13,24,.57),rgba(8,16,26,.72));transition:background .65s ease}
+.night .bgShade{background:linear-gradient(90deg,#03070ccc,#020408e8)}
+body.hello-scene .bgShade{background:linear-gradient(90deg,rgba(4,13,24,.65),rgba(8,16,26,.43))}
+body.hello-scene .content{background:rgba(13,22,33,.76)}
+.clock-focus .bgShade{background:linear-gradient(90deg,rgba(4,13,24,.35),rgba(8,16,26,.35))}
+.clock-focus.hello-scene .bgShade{background:linear-gradient(90deg,rgba(4,13,24,.70),rgba(8,16,26,.16))}
+.clock-focus.hello-scene .clockCard{align-items:flex-start;text-align:left;padding-left:6%}
+.clock-focus.hello-scene .clockTop,.clock-focus.hello-scene .clockFoot{justify-content:flex-start}
+.headRight button#keepAwake[aria-pressed=true]{color:#b7f3d0;border-color:#73d1ac77}
+.clockMode{font-size:10px}
+.compact{min-height:34px;padding:5px 10px;font-size:12px}
+.customAppTiles{margin-top:0}.customAppTiles:empty{display:none}
+.customAppItem{display:flex;align-items:stretch;gap:4px;min-width:0;position:relative}
+.customAppItem button:first-child{min-width:0;flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;display:block;text-align:left;background:#213449;padding:7px 9px;font-size:13px;min-height:39px}
+.customAppItem button:last-child{min-width:36px;min-height:39px;padding:5px 7px;font-size:13px;background:#122133}
+.addAppForm{padding:5px 8px;border-radius:13px;background:#081320bb;border:1px solid #334762}
+.settingGroup{padding:7px 10px;background:#07132073;border:1px solid #263c53;border-radius:13px;margin:8px 0}
+.settingRow{padding:3px 0 5px}.settingRow strong{font-size:14px}.settingRow small{font-size:11px;display:block;color:var(--muted);line-height:1.3}
+.settingGroup .field{margin:5px 0;font-size:14px}.settingGroup select{max-width:52%;font-size:13px;min-height:34px;padding:4px 8px}.settingGroup input{min-height:38px;font-size:13px}.settingGroup button{min-height:36px;font-size:13px;padding:6px 9px}
+.appMode .launcherBody{grid-template-columns:minmax(0,1fr) minmax(190px,.37fr)}
+.appMode .launcherSide{display:flex;justify-content:space-between}
+.appMode #launcherURL,.appMode #launchLoad,.appMode #launchSave,.appMode #launcherItems{display:none}
+.appMode .launcherInput{display:none}
+@media(min-width:731px) and (max-height:600px){.headRight{gap:4px}.headRight button{padding:4px 8px;font-size:12px;min-width:34px}.content{max-height:390px}.page.active{overflow-y:auto;scrollbar-width:thin}.clockCard{min-height:325px}.headRight .status{margin-right:3px;font-size:10px}.customAppTiles{grid-template-columns:1fr 1fr}}
+@media(max-width:730px){#keepAwake span{display:none}.headRight{gap:4px}.headRight button{min-width:34px;padding:3px 6px}.clock-focus.hello-scene .clockCard{padding-left:6%}.appMode .launcherBody{display:flex}.appMode #embedBox{height:52vh}}
+@media(prefers-reduced-motion:reduce){.bgLayer{transition:none}}
