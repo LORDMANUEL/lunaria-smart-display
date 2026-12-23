@@ -17,3 +17,5 @@ El código, documentación y recursos visuales originales de Lunaria se publican
 Las bibliotecas conservan sus avisos y permisos originales; Nginx y Docker se gestionan por sus respectivos proyectos. No se incluyen reels descargados ni cuentas privadas. Repositorio público no equivale a dominio público: GitHub permite ver y crear forks dentro del servicio conforme a sus [términos](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
 
 Ver [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Los binarios de servidor portable también incluyen la biblioteca estándar Go y, en Windows, x/sys: [BSD Go](licenses/go-toolchain-LICENSE.txt) y [BSD x/sys](licenses/golang-x-sys-LICENSE.txt). Esos componentes no se relicencian.

@@ -1,0 +1,23 @@
+[Unit]
+Description=Lunaria Smart Display
+After=network.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+EnvironmentFile=-/etc/default/lunaria-smart-display
+ExecStart=/usr/bin/lunaria-smart-display
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+MemoryMax=96M
+CPUQuota=50%
+TasksMax=32
+
+[Install]
+WantedBy=multi-user.target

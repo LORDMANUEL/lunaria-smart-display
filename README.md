@@ -48,6 +48,14 @@ Capturas y demo obtenidas de la aplicación publicada; tareas de ejemplo. La dem
 - Studio: widgets de HTML/CSS/JS con animación GSAP y Three.js, ejecutados en un iframe aislado.
 - Sin cuenta, base de datos, API de pago ni proceso de compilación obligatorio.
 
+## Descargas · V11.0.0
+
+[Ver release v11.0.0 y paquetes](https://github.com/LORDMANUEL/lunaria-smart-display/releases/tag/v11.0.0) · [Manual de paquetes](docs/PAQUETES.md) · [Pruebas y límites](docs/QA-11.0.0.md)
+
+- Debian amd64/arm64: `.deb` con servicio systemd y arranque automático.
+- Windows x64: ZIP con `Lunaria.exe` portable, acceso localhost y scripts de servicio Windows.
+- Servidor embebido en Go: por defecto `http://127.0.0.1:8787/`, sin dependencias de Node/Python/Nginx.
+
 ## Instalar en Debian 12/13
 
 ```bash
@@ -105,9 +113,9 @@ En [guía Debian](docs/DEBIAN.md) encontrarás HTTPS, dispositivos y diagnóstic
 |---|---|
 | [Manual de usuario](docs/MANUAL.md) | Pasos ilustrados para usar cada tarjeta |
 | [Casos de uso](docs/CASOS-DE-USO.md) | 12 escenarios y criterios de aceptación |
-| [Debian](docs/DEBIAN.md) · [Docker](docs/DOCKER.md) | Instalación, HTTPS, mantenimiento y recuperación |
+| [Debian](docs/DEBIAN.md) · [Docker](docs/DOCKER.md) · [Paquetes](docs/PAQUETES.md) | Instalación, HTTPS, mantenimiento y recuperación |
 | [Arquitectura](docs/ARCHITECTURE.md) | Módulos, almacenamiento y despliegue |
-| [Código explicado línea por línea](docs/codigo/README.md) | Referencia de cada línea del código original y despliegue |
+| [Código explicado línea por línea](docs/codigo/README.md) | 1,555 líneas del código original y servidor/distribución |
 | [Licencias](LICENSES.md) · [Dependencias](THIRD_PARTY_NOTICES.md) · [Contribuciones](CONTRIBUTING.md) | Titularidad, uso personal y licencias de terceros |
 
 ## Importante

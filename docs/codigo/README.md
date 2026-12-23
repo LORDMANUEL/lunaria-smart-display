@@ -1,6 +1,6 @@
 # Código documentado línea por línea · Lunaria V11
 
-**1136 líneas de código original, configuración de despliegue y pruebas**, distribuidas en 17 archivos. Cada fila enlaza el número exacto del código en GitHub y explica el propósito de la línea. Las líneas extensas contienen varias instrucciones: resumimos su operación completa o los selectores y propiedades relevantes, preservando el código sin cambiar la lógica.
+**1555 líneas de código original, configuración de despliegue y pruebas**, distribuidas en 32 archivos. Cada fila enlaza el número exacto del código en GitHub y explica el propósito de la línea. Las líneas extensas contienen varias instrucciones: resumimos su operación completa o los selectores y propiedades relevantes, preservando el código sin cambiar la lógica.
 
 El JavaScript de producción se mantiene como se probó en Nexus. No se reformatea ni se duplican las bibliotecas de terceros (GSAP, Three.js, JSZip); conservan sus fuentes y licencias respectivas. En cada actualización de código, revisar los números de línea y actualizar su SHA-256.
 
@@ -23,6 +23,8 @@ El JavaScript de producción se mantiene como se probó en Nexus. No se reformat
 | `dist/themes-v10.css` | 88 | [Explicación línea por línea](dist-themes-v10-css.md) |
 | `dist/themes.css` | 70 | [Explicación línea por línea](dist-themes-css.md) |
 | `dist/widgets.css` | 74 | [Explicación línea por línea](dist-widgets-css.md) |
+
+**Servidor y paquetes:** [referencia de 419 líneas adicionales en 15 archivos](servidor-distribucion.md).
 
 ## Flujo de aplicación
 
