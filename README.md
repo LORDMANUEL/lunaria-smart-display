@@ -1,9 +1,44 @@
-# Lunaria · Smart Display
+<div align="center">
+
+# ☾ Lunaria · Smart Display
+
+**Una pantalla que se siente tuya.**  
+Reloj animado · Radio · Apps · Lectura · Tareas · Widgets
+
+**Creado por Luis Manuel Fajardo Rivera / Lunaria Studio** · V11
+
+[▶ Probar en vivo](https://nexusmedi.org/lunaria/) · [Manual ilustrado](docs/MANUAL.md) · [Instalar](#instalar-en-debian-1213) · [Código documentado](docs/codigo/README.md)
+
+</div>
 
 Panel inteligente web para Echo Show 5, tablets, PC y pantallas de escritorio.
 **Versión 11 — 23 de diciembre de 2026.**
 
-![Vista previa del tema de primavera](dist/donghua-spring.webp)
+<p align="center">
+<a href="docs/media/lunaria-demo.mp4"><img src="docs/media/lunaria-preview.gif" alt="Lunaria en movimiento: primavera e invierno" width="920"></a>
+</p>
+
+[Ver captura de alta resolución](docs/media/01-reloj-primavera.jpg)
+
+**[▶ Ver demostración en MP4 (21 s)](docs/media/lunaria-demo.mp4)** · **[Probar Lunaria en vivo](https://nexusmedi.org/lunaria/)**
+
+![Licencia](https://img.shields.io/badge/licencia-Uso%20personal-gold) ![Static](https://img.shields.io/badge/HTML%20CSS%20JS-sin%20build-blue) ![Debian](https://img.shields.io/badge/Debian-12%20%7C%2013-red)
+
+### Galería de la interfaz real
+
+| Invierno | Cyberpunk | Kawaii |
+|---|---|---|
+| ![Reloj invierno](docs/media/02-reloj-invierno.jpg) | ![Reloj Cyberpunk](docs/media/03-reloj-cyberpunk.jpg) | ![Reloj Kawaii](docs/media/04-reloj-kawaii.jpg) |
+
+| Radio | Apps | Tareas |
+|---|---|---|
+| ![Radio](docs/media/05-radio-anime.jpg) | ![Apps](docs/media/06-apps.jpg) | ![Tareas](docs/media/07-tareas.jpg) |
+
+| EPUB | Studio | Temas |
+|---|---|---|
+| ![EPUB](docs/media/08-lectura-epub.jpg) | ![Studio](docs/media/09-studio.jpg) | ![Temas](docs/media/10-ajustes.jpg) |
+
+Capturas y demo obtenidas de la aplicación publicada; tareas de ejemplo. La demostración no requiere audio. Las animaciones se ejecutan en el navegador.
 
 ## Funciones
 - Reloj grande con diecisiete temas y efectos ambientales específicos; indicador de alarma solo cuando existe una activa.
@@ -64,7 +99,16 @@ sudo bash install.sh
 
 Para quitar únicamente Lunaria: `sudo bash uninstall.sh`. Nginx y otros sitios quedan intactos.
 En [guía Debian](docs/DEBIAN.md) encontrarás HTTPS, dispositivos y diagnóstico.
-[Arquitectura](docs/ARCHITECTURE.md) · [Dependencias y atribuciones](THIRD_PARTY_NOTICES.md).
+## Documentación
+
+| Documento | Contenido |
+|---|---|
+| [Manual de usuario](docs/MANUAL.md) | Pasos ilustrados para usar cada tarjeta |
+| [Casos de uso](docs/CASOS-DE-USO.md) | 12 escenarios y criterios de aceptación |
+| [Debian](docs/DEBIAN.md) · [Docker](docs/DOCKER.md) | Instalación, HTTPS, mantenimiento y recuperación |
+| [Arquitectura](docs/ARCHITECTURE.md) | Módulos, almacenamiento y despliegue |
+| [Código explicado línea por línea](docs/codigo/README.md) | Referencia de cada línea del código original y despliegue |
+| [Licencias](LICENSES.md) · [Dependencias](THIRD_PARTY_NOTICES.md) · [Contribuciones](CONTRIBUTING.md) | Titularidad, uso personal y licencias de terceros |
 
 ## Importante
 - El panel HTTP local funciona sin servicios externos para reloj, temas y tareas. Radio, reproductores externos y medios remotos requieren Internet.
@@ -72,4 +116,4 @@ En [guía Debian](docs/DEBIAN.md) encontrarás HTTPS, dispositivos y diagnóstic
 - Alarmas web funcionan mientras la pestaña esté viva. Para despertarse, usá la alarma nativa de Alexa.
 - Spotify, YouTube, TikTok y ChatGPT controlan su acceso, reproducción y limitaciones. No se eluden sus restricciones.
 - Los datos se guardan en el navegador y están separados por origen (IP, puerto o dominio). No se sincronizan entre dispositivos.
-- El proyecto se publica para poder clonarlo e instalarlo; la licencia general de redistribución del código y arte original queda por definir. Las dependencias conservan sus propias licencias.
+- **Copyright © 2026 Luis Manuel Fajardo Rivera / Lunaria Studio.** [Licencia Lunaria de uso personal](LICENSE): podés clonar, instalar y adaptar para uso personal no comercial. La redistribución de versiones modificadas o explotación comercial requiere permiso del titular. [Política de contribución](CONTRIBUTING.md) · [Licencias de terceros](LICENSES.md).
