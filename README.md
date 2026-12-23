@@ -29,6 +29,23 @@ El servidor debe estar accesible desde la red del Echo.
 
 Puerto alternativo: `sudo bash install.sh 8090` (puerto libre). En equipos con Nginx ya configurado, revisá el puerto antes de instalar. El instalador no reemplaza el sitio por defecto ni otros sitios.
 
+## Alternativa: Docker Compose (servidores con otros servicios)
+
+En un servidor Debian o Ubuntu que ya tenga Docker y Compose, esta opción no instala Nginx en el sistema ni ocupa los puertos 80/443:
+
+```bash
+git clone https://github.com/LORDMANUEL/lunaria-smart-display.git
+cd lunaria-smart-display
+docker compose up -d --wait
+docker compose ps
+```
+
+Acceso: `http://IP_DEL_SERVIDOR:8080/`. Contenedor Nginx sobre Debian 12, con usuario sin privilegios, recursos limitados, healthcheck, sistema de archivos de solo lectura y reinicio automático. Imagen fijada por digest.
+
+Para otro puerto, `LUNARIA_PORT=8090 docker compose up -d --wait`. Si usás un proxy HTTPS local, limitá `LUNARIA_BIND` a la dirección privada desde la cual se conecta el proxy. Para persistir estas opciones, definilas en un archivo `.env` local (no se sube al repo).
+
+Actualización: `git pull --ff-only && docker compose up -d --wait`. Detener solo Lunaria: `docker compose down`.
+
 ## Vista previa sin instalar
 Desde el repositorio:
 ```bash
